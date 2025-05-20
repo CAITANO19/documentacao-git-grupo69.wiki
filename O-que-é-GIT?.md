@@ -1,3 +1,0 @@
-O Git é um sistema de controle de versões distribuído, de código aberto e gratuito, usado para rastrear alterações em arquivos e, portanto, controlar projetos de software. Ele permite que desenvolvedores, ou qualquer pessoa que trabalhe com arquivos, rastreie as mudanças ao longo do tempo, colaborando de forma eficiente e gerenciando projetos de forma organizada.
-
-Em termos mais simples: Imagine um bloco de notas. Com o Git, você pode salvar versões diferentes do bloco de notas, voltando para versões anteriores se necessário, e também acompanhar quem fez quais alterações. 
